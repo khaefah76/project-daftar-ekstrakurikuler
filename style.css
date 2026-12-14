@@ -1,0 +1,174 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: rgb(152, 204, 207);
+    color: #292929;
+}
+
+.container {
+    width: 96%;
+    margin: 30px auto;
+}
+
+/* HEADER */
+header {
+    background-color: #2c206d;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    border-radius: 20px;
+}
+
+header h2 {
+    font-size: 32px;
+    font-family: 'Times New Roman';
+    margin-bottom: 25px;
+}
+
+header small {
+    font-size: 17px;
+}
+
+/* NAVIGASI */
+nav {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin: 15px 0 35px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #666;
+    border: 1px solid #ddd;
+    padding: 14px 40px;
+    border-radius: 20px;
+    font-weight: bold;
+    text-align: center;
+}
+
+nav .active {
+    background-color: #2c206d;
+    color: white;
+    border-color: #2c206d;
+}
+
+/* GRID EKSKUL */
+.ekskul {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+    padding: 0 10px;
+}
+
+/* KARTU EKSKUL */
+.card {
+    border: 2px solid #e8e8e8;
+    border-radius: 18px;
+    overflow: hidden;
+    background-color: white;
+}
+
+/* HEADER KARTU */
+.card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 20px;
+}
+
+/* LOGO DAN NAMA EKSKUL */
+.judul-ekskul {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.judul-ekskul h3 {
+    font-size: 20px;
+}
+
+.judul-ekskul img {
+    width: 45px;
+    height: 45px;
+    object-fit: contain;
+}
+
+.card-header span {
+    font-size: 14px;
+    color: #666;
+}
+
+/* WARNA HEADER */
+.merah {
+    background-color: #FCA5A5;
+}
+
+.coklat {
+    background-color: #D6BFA8;
+}
+
+.kuning {
+    background-color: #FEF9C3;
+}
+
+.hijau {
+    background-color: #BBF7D0;
+}
+
+.biru {
+    background-color: #BFDBFE;
+}
+
+.hitam {
+    background-color: #cad2da;
+}
+
+/* ISI KARTU */
+.card-body {
+    padding: 20px 25px;
+}
+
+.card-body p {
+    margin-bottom: 15px;
+    font-size: 16px;
+    color: #555;
+}
+
+.card-body .jadwal {
+    color: #2c206d;
+    font-weight: bold;
+}
+
+/* TOMBOL DAFTAR */
+.tombol {
+    display: block;
+    text-align: center;
+    text-decoration: none;
+    background-color: #2c206d;
+    color: white;
+    padding: 15px;
+    border-radius: 25px;
+    font-size: 14px;
+    font-weight: bold;
+    margin-top: 18px;
+}
+
+.tombol:hover {
+    background-color: #2c206d;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    color: #757171;
+    margin-top: 100px;
+    padding: 20px;
+    font-size: 15px;
+}
+
